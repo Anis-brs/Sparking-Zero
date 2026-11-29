@@ -7,9 +7,9 @@ jobs:
   pr_job:
     runs-on: ubuntu-latest
     steps:
-    - name: Message PR
+      - name: Message PR
       run: echo &quot;Ce workflow se déclenche UNIQUEMENT lors d&#39;une Pull Request !&quot;
-    - name: Télécharger le code
+      - name: Télécharger le code
       uses: actions/checkout@v3
-    - name: Lister les fichiers
+      - name: Lister les fichiers
       run: ls -l
